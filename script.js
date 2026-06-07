@@ -11,7 +11,6 @@ const themeToggle = document.querySelector("[data-theme-toggle]");
 const printButton = document.querySelector("[data-print]");
 const copyEmailButton = document.querySelector("[data-copy-email]");
 const copyStatus = document.querySelector("[data-copy-status]");
-const year = document.querySelector("[data-year]");
 
 const storageKey = "portfolio-theme";
 const savedTheme = localStorage.getItem(storageKey);
@@ -19,7 +18,6 @@ const prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
 const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
 root.dataset.theme = savedTheme || (prefersDark ? "dark" : "dark");
-if (year) year.textContent = new Date().getFullYear();
 
 // ----------------------------------------------- nav
 

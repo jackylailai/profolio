@@ -19,8 +19,7 @@ const DEFAULT_URL = "https://jackylailai.github.io/profolio/";
 const baseUrl = (process.argv[2] || DEFAULT_URL).replace(/\/$/, "");
 
 const targets = [
-  { path: "/",      heroSelector: "section.hero h1",        label: "main portfolio" },
-  { path: "/life/", heroSelector: "section.life-hero h1",   label: "life page" },
+  { path: "/", heroSelector: "section.hero h1", label: "main portfolio" },
 ];
 
 const MIN_OPACITY = 0.9;

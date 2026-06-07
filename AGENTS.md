@@ -24,7 +24,6 @@ content/
 styles.css      — design tokens + all visual rules
 script.js       — minimal vanilla JS: theme, nav, scroll observers, typed.js, copy-to-clipboard. Loaded by render.js after hydration.
 editor/         — local content.json editor (single HTML, form-based). Loads content/content.json, lets you edit, downloads the result. Not used by the live site.
-life/           — /life/ subpage (blog + photos + now). Self-contained: index.html + life.css. Shares ../styles.css design tokens.
 assets/         — images and static media referenced by index.html
 scripts/        — CI / dev scripts. Currently: smoke.mjs (Playwright visual smoke test). Not loaded by the site.
 README.md       — short user-facing notes about deploying to GitHub Pages

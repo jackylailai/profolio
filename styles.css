@@ -416,10 +416,6 @@ textarea {
   padding: 140px 0 80px;
 }
 
-.hero-image {
-  display: none;
-}
-
 .hero-overlay {
   position: absolute;
   inset: -10%;
@@ -478,7 +474,6 @@ textarea {
 
 .eyebrow,
 .section-kicker,
-.project-type,
 .timeline-date {
   margin: 0;
   font-family: var(--font-mono);
@@ -702,7 +697,6 @@ textarea {
 }
 
 .skill-panel,
-.project-card,
 .timeline-item,
 .certificate-grid article {
   position: relative;
@@ -717,7 +711,6 @@ textarea {
 }
 
 .skill-panel:hover,
-.project-card:hover,
 .certificate-grid article:hover {
   transform: translateY(-3px);
   border-color: var(--accent);
@@ -744,7 +737,6 @@ textarea {
 }
 
 .skill-panel h3,
-.project-card h3,
 .timeline-item h3,
 .certificate-grid h3 {
   margin: 18px 0 12px;
@@ -755,8 +747,7 @@ textarea {
   color: var(--ink-strong);
 }
 
-.tag-list,
-.meta-list {
+.tag-list {
   display: flex;
   flex-wrap: wrap;
   gap: 6px;
@@ -765,8 +756,7 @@ textarea {
   list-style: none;
 }
 
-.tag-list li,
-.meta-list li {
+.tag-list li {
   border: 1px solid var(--line-strong);
   border-radius: 999px;
   padding: 5px 11px;
@@ -777,8 +767,7 @@ textarea {
   transition: color var(--motion-fast), border-color var(--motion-fast);
 }
 
-.tag-list li:hover,
-.meta-list li:hover {
+.tag-list li:hover {
   color: var(--accent-strong);
   border-color: var(--accent);
 }
@@ -789,94 +778,6 @@ textarea {
   background:
     radial-gradient(circle at 80% -10%, var(--violet-soft), transparent 50%),
     transparent;
-}
-
-.project-grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 18px;
-}
-
-.project-visual {
-  position: relative;
-  height: 200px;
-  overflow: hidden;
-  border-bottom: 1px solid var(--line);
-}
-
-.project-visual span {
-  position: absolute;
-  display: block;
-  border-radius: 8px;
-  background: rgba(255, 255, 255, 0.06);
-  border: 1px solid var(--line-strong);
-  backdrop-filter: blur(6px);
-}
-
-.visual-one {
-  background:
-    linear-gradient(135deg, rgba(34, 211, 238, 0.25), rgba(167, 139, 250, 0.22)),
-    radial-gradient(circle at 30% 40%, rgba(34, 211, 238, 0.35), transparent 60%),
-    #0a1020;
-}
-
-.visual-two {
-  background:
-    linear-gradient(135deg, rgba(167, 139, 250, 0.22), rgba(244, 114, 182, 0.18)),
-    radial-gradient(circle at 70% 60%, rgba(167, 139, 250, 0.35), transparent 60%),
-    #0a1020;
-}
-
-.visual-three {
-  background:
-    linear-gradient(135deg, rgba(34, 211, 238, 0.18), rgba(8, 145, 178, 0.22)),
-    radial-gradient(circle at 50% 50%, rgba(34, 211, 238, 0.28), transparent 60%),
-    #0a1020;
-}
-
-.visual-one span:nth-child(1),
-.visual-two span:nth-child(1),
-.visual-three span:nth-child(1) {
-  inset: 32px auto auto 28px;
-  width: 58%;
-  height: 28px;
-}
-
-.visual-one span:nth-child(2),
-.visual-two span:nth-child(2),
-.visual-three span:nth-child(2) {
-  inset: 78px auto auto 28px;
-  width: 46%;
-  height: 70px;
-}
-
-.visual-one span:nth-child(3),
-.visual-two span:nth-child(3),
-.visual-three span:nth-child(3) {
-  right: 28px;
-  bottom: 30px;
-  width: 74px;
-  height: 74px;
-  border-radius: 50%;
-  background:
-    radial-gradient(circle at 30% 30%, var(--accent), transparent 60%),
-    rgba(34, 211, 238, 0.15);
-  border-color: var(--accent);
-}
-
-.project-body {
-  padding: 24px;
-}
-
-.project-body p:not(.project-type) {
-  min-height: 72px;
-  margin: 12px 0 18px;
-  color: var(--muted);
-  font-size: 0.95rem;
-}
-
-.project-type {
-  color: var(--violet);
 }
 
 /* ----------------------------------------------- featured resume helper block */
@@ -1310,7 +1211,6 @@ textarea {
   }
 
   .skill-grid,
-  .project-grid,
   .certificate-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
@@ -1369,13 +1269,8 @@ textarea {
   }
 
   .skill-grid,
-  .project-grid,
   .certificate-grid {
     grid-template-columns: 1fr;
-  }
-
-  .project-body p:not(.project-type) {
-    min-height: auto;
   }
 
   .pillar-grid {
@@ -1450,7 +1345,6 @@ textarea {
   .hero-status,
   .nav-toggle,
   .site-footer,
-  .project-visual,
   .contact-actions,
   .featured-project::before,
   .architecture {
@@ -1470,7 +1364,6 @@ textarea {
 
   .hero-metrics,
   .skill-grid,
-  .project-grid,
   .certificate-grid,
   .two-column,
   .contact-layout,
@@ -1480,7 +1373,6 @@ textarea {
     grid-template-columns: 1fr 1fr;
   }
 
-  .project-card,
   .skill-panel,
   .timeline-item,
   .certificate-grid article,
